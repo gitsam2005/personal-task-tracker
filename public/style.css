@@ -1,0 +1,40 @@
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Priority Colors */
+.priority-low { border-left: 4px solid #28a745 !important; background-color: #d4edda; }
+.priority-medium { border-left: 4px solid #ffc107 !important; background-color: #fff3cd; }
+.priority-high { border-left: 4px solid #dc3545 !important; background-color: #f8d7da; }
+
+.completed { text-decoration: line-through; opacity: 0.6; }
+
+#calendarPreview ul { list-style: none; padding: 0; }
+#calendarPreview li { margin: 5px 0; color: #6c757d; }
+
+/* Overdue Highlighting (New: Feature 2) */
+.card.border-danger {
+    border-left: 4px solid #dc3545 !important;
+    background-color: #f8d7da !important;
+    animation: pulse 2s infinite;  /* Subtle pulse effect */
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3); }
+    50% { box-shadow: 0 2px 8px rgba(220, 53, 69, 0.6); }
+    100% { box-shadow: 0 2px 4px rgba(220, 53, 69, 0.3); }
+}
+
+.text-danger i { color: #dc3545; }
+
+/* Progress Bar Colors (New: For Feature 3 Stats) */
+.progress-bar.bg-success { background-color: #28a745 !important; }
+.progress-bar.bg-warning { background-color: #ffc107 !important; }
+.progress-bar.bg-danger { background-color: #dc3545 !important; }
